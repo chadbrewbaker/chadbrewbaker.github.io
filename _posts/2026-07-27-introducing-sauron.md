@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "A proof assistant that segfaults on a terminal resize"
+title: "A proof assistant that segfaults on an interrupted read"
 subtitle: "What fault injection found in Lean 4, binutils, and the rest of your toolchain"
 date: 2026-07-27
 author: Chad Brewbaker
@@ -30,9 +30,30 @@ Eleven call sites in that same file pass `decode_io_error(errno, nullptr)`. The
 debug build the assertion catches it; in the binary you ship, the assertion is
 gone and only the dereference remains.
 
-`EINTR` is not exotic. It arrives on `SIGWINCH` when a terminal is resized, on
-`SIGCHLD` when a subprocess exits, on `SIGPROF` under a profiler. **A Lean
-program reading stdin in a resized terminal can segfault.**
+**How reachable is this?** Less than I first assumed, and I checked before
+publishing rather than after.
+
+`EINTR` on a blocking read requires a signal that is *caught* — a handler
+installed without `SA_RESTART`. Signals with default disposition *ignore*, like
+`SIGWINCH`, do not interrupt anything. I sent `SIGWINCH`, `SIGCONT`, `SIGUSR1`
+and `SIGTSTP` to a Lean binary mid-read:
+
+```
+  WINCH   rc=0   survived
+  CONT    rc=0   survived
+  USR1    rc=0   survived
+  TSTP    rc=0   survived
+```
+
+**All four survived.** A Lean binary installs handlers for exactly three
+signals — `SIGBUS`, `SIGPIPE`, `SIGSEGV` — and all three are set with
+`SA_RESTART`.
+
+So the realistic triggers are narrower: a slow or interrupted device, an NFS
+mount going away, a `SIGALRM` timeout in a program that installs one, `ptrace`
+attaching, or any library in the process that installs a handler of its own. The
+crash is real and the path to it is real; **it is not a routine terminal
+resize**, and I should not have written that it was.
 
 I reproduced it in five of my own Lean utilities. Their sources wrap the read in
 `try ... catch e`. They were *written* to handle I/O errors, and the handler is
