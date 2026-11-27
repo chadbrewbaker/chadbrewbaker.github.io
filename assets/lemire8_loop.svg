@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="547.2pt" height="280.8pt" viewBox="0 0 547.2 280.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-27T05:47:07.457528</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 280.8 
+L 547.2 280.8 
+L 547.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 164.773438 261.576 
+L 536.4 261.576 
+L 536.4 25.918125 
+L 164.773438 25.918125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 164.773438 51.576435 
+L 497.975216 51.576435 
+L 497.975216 36.629847 
+L 164.773438 36.629847 
+z
+" clip-path="url(#p87ce79606a)" style="fill: #b8b6ae; opacity: 0.45"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 164.773438 76.487415 
+L 334.38941 76.487415 
+L 334.38941 61.540827 
+L 164.773438 61.540827 
+z
+" clip-path="url(#p87ce79606a)" style="fill: #b8b6ae; opacity: 0.45"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 164.773438 101.398396 
+L 325.34416 101.398396 
+L 325.34416 86.451807 
+L 164.773438 86.451807 
+z
+" clip-path="url(#p87ce79606a)" style="fill: #b8b6ae; opacity: 0.45"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 164.773438 126.309376 
+L 322.329076 126.309376 
+L 322.329076 111.362788 
+L 164.773438 111.362788 
+z
+" clip-path="url(#p87ce79606a)" style="fill: #b8b6ae; opacity: 0.45"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 164.773438 151.220357 
+L 202.426921 151.220357 
+L 202.426921 136.273768 
+L 164.773438 136.273768 
+z
+" clip-path="url(#p87ce79606a)" style="fill: #b8b6ae"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 164.773438 176.131337 
+L 199.552074 176.131337 
+L 199.552074 161.184749 
+L 164.773438 161.184749 
+z
+" clip-path="url(#p87ce79606a)" style="fill: #b8b6ae"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 164.773438 201.042318 
+L 195.76569 201.042318 
+L 195.76569 186.095729 
+L 164.773438 186.095729 
+z
+" clip-path="url(#p87ce79606a)" style="fill: #b8b6ae"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 164.773438 225.953298 
+L 190.296469 225.953298 
+L 190.296469 211.00671 
+L 164.773438 211.00671 
+z
+" clip-path="url(#p87ce79606a)" style="fill: #2a6fdb"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 164.773438 250.864278 
+L 186.930795 250.864278 
+L 186.930795 235.91769 
+L 164.773438 235.91769 
+z
+" clip-path="url(#p87ce79606a)" style="fill: #b8b6ae"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="161.273438" y="247.190203" transform="rotate(-0 161.273438 247.190203)">hand-written NEON UDOT</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="161.273438" y="222.279223" transform="rotate(-0 161.273438 222.279223)">new mask test, 32-bit (so32)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="161.273438" y="197.368242" transform="rotate(-0 161.273438 197.368242)">new mask test, 64-bit product</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="161.273438" y="172.457262" transform="rotate(-0 161.273438 172.457262)">fastswar, branch-free</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="161.273438" y="147.546281" transform="rotate(-0 161.273438 147.546281)">Bob (masked shift)</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="161.273438" y="122.635301" transform="rotate(-0 161.273438 122.635301)">Bob, length test first</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="161.273438" y="97.72432" transform="rotate(-0 161.273438 97.72432)">fastswar</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="161.273438" y="72.81334" transform="rotate(-0 161.273438 72.81334)">multiply-first</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="161.273438" y="47.902359" transform="rotate(-0 161.273438 47.902359)">naive</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="502.182309" y="46.700797" transform="rotate(-0 502.182309 46.700797)">4.75</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="338.596503" y="71.611777" transform="rotate(-0 338.596503 71.611777)">2.42</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="329.551253" y="96.522758" transform="rotate(-0 329.551253 96.522758)">2.29</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="326.53617" y="121.433738" transform="rotate(-0 326.53617 121.433738)">2.25</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="206.634014" y="146.344719" transform="rotate(-0 206.634014 146.344719)">0.54</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="203.759167" y="171.255699" transform="rotate(-0 203.759167 171.255699)">0.50</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="199.972784" y="196.16668" transform="rotate(-0 199.972784 196.16668)">0.44</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #222222" x="194.503562" y="221.07766" transform="rotate(-0 194.503562 221.07766)">0.36</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="191.137888" y="245.988641" transform="rotate(-0 191.137888 245.988641)">0.32</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(430.501953 225.313642)">ns per string, half invalid</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(360.852422 235.515966)">faded: clang did not vectorize (branches)</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #222222" x="164.773438" y="19.918125" transform="rotate(-0 164.773438 19.918125)">In a loop, the new mask test parses a string in 0.36 ns</text>
+   </g>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="5.472" y="277.992" transform="rotate(-0 5.472 277.992)">M2 Ultra, clang -O3 -mcpu=native, batches of 4096, 20M strings, best of 5</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p87ce79606a">
+   <rect x="164.773438" y="25.918125" width="371.626562" height="235.657875"/>
+  </clipPath>
+ </defs>
+</svg>
